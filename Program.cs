@@ -53,69 +53,8 @@ namespace FunctionTask
             customerName = textInfo.ToTitleCase(customerName.Trim().ToLower());
             Console.WriteLine("Customer :" + customerName);
             Console.WriteLine("Date     :" + invoiceDate);
-            Console.WriteLine("========================================");
-        }
-
-
-
-
-        //Public static double void ConvertTemperature(double value, string fromUnit, string toUnit)
-        // {
-
-        //     double result1 = ConvertTemperature(0, "C", "F");
-        //     double result2 = ConvertTemperature(100, "C", "K");
-        //     double result3 = ConvertTemperature(32, "F", "C");
-
-
-        //     Console.WriteLine("0 °C → °F = " + result1);
-        //     Console.WriteLine("100 °C → K = " + result2);
-        //     Console.WriteLine("32 °F → °C = " + result3);
-        // }
-
-
-
-        //Public static double void ConvertTemperature(double value, string fromUnit, string toUnit)
-        //{
-        //    double result;
-        //    if (fromUnit == "C" && toUnit == "F")
-        //    {
-        //        result = (value * 9.0 / 5.0) + 32;
-        //    }
-        //    // من °C إلى K
-        //    else if (fromUnit == "C" && toUnit == "K")
-        //    {
-        //        result = value + 273.15;
-        //    }
-
-        //    else if (fromUnit == "F" && toUnit == "C")
-        //    {
-        //        result = (value - 32) * 5.0 / 9.0;
-        //    }
-
-        //    else if (fromUnit == "F" && toUnit == "K")
-        //    {
-        //        result = ((value - 32) * 5.0 / 9.0) + 273.15;
-
-
-        //else if (fromUnit == "K" && toUnit == "C")
-        //        {
-        //            result = value - 273.15;
-        //        }
-
-        //        else if (fromUnit == "K" && toUnit == "F")
-        //        {
-        //            result = ((value - 273.15) * 9.0 / 5.0) + 32;
-        //        }
-        //        else
-        //        {
-        //            return -999;
-        //        }
-
-        //        return Math.Round(result, 2);
-        //    }
-        //}
-
-
+           
+        
         public static void PrintSessionTimer()
         {
             string sessionInfo = GetSessionInfo();
